@@ -1,0 +1,7 @@
+{
+  "name": "QuickBite Food Delivery",
+  "description": "A modern, premium food delivery application with a seamless user experience, featuring restaurant listings, menu browsing, and cart management.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
